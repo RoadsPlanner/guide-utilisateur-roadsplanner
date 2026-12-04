@@ -1,6 +1,6 @@
 # Coût, dates et visuel de l'hébergement
 
-Depuis la version 2, le formulaire **Hébergement** (hôtel, gîte, camping) vous permet aussi de noter **combien coûte le séjour**, de **corriger les dates** et de **joindre un visuel**. Le reste du formulaire est décrit dans [Choisir où dormir](hebergement.md).
+Le formulaire **Hébergement** (hôtel, gîte, camping) vous permet aussi de noter **combien coûte le séjour**, de **corriger les dates** et de **joindre un visuel**. Le reste du formulaire est décrit dans [Choisir où dormir](hebergement.md).
 
 ![Le formulaire « Hébergement » avec le coût du séjour](../images/captures/hebergement-cout.png){ .capture loading=lazy }
 

@@ -1,6 +1,6 @@
 # Accommodation cost, dates and attachment
 
-Since version 2, the **Hébergement** (*Accommodation*) form (hotel, gîte, campsite) also lets you note **how much the stay costs**, **correct the dates** and **attach a file**. The rest of the form is described in [Choose where to sleep](hebergement.md).
+The **Hébergement** (*Accommodation*) form (hotel, gîte, campsite) also lets you note **how much the stay costs**, **correct the dates** and **attach a file**. The rest of the form is described in [Choose where to sleep](hebergement.md).
 
 ![The « Hébergement » form with the cost of the stay](../images/captures/hebergement-cout.png){ .capture loading=lazy }
 

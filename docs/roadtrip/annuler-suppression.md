@@ -1,6 +1,6 @@
 # Annuler une suppression
 
-Vous avez supprimé un roadtrip par erreur ? Depuis la version 2, vous pouvez **revenir en arrière**.
+Vous avez supprimé un roadtrip par erreur ? Vous pouvez **revenir en arrière**.
 
 ## Comment faire
 

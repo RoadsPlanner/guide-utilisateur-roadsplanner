@@ -20,9 +20,6 @@ Ensuite, vous arrivez sur **Mes roadtrips**.
 !!! tip "Revoir l'accueil"
     L'accueil ne s'affiche qu'une fois par compte. Pour le revoir, ajoutez `/bienvenue` à l'adresse de l'application.
 
-!!! note "Vous aviez déjà un compte ?"
-    Les comptes créés avant la version 2 voient l'accueil une seule fois, à la prochaine connexion.
-
 ## Autoriser la localisation ?
 
 Juste après l'accueil, une fenêtre **« Autoriser la localisation ? »** explique à quoi sert votre position :

@@ -20,9 +20,6 @@ You then land on **Mes roadtrips** (*My road trips*).
 !!! tip "See the welcome again"
     The welcome is shown only once per account. To see it again, add `/bienvenue` to the app's address.
 
-!!! note "Did you already have an account?"
-    Accounts created before version 2 see the welcome once, at their next login.
-
 ## Allow location?
 
 Just after the welcome, an **« Autoriser la localisation ? »** (*Allow location?*) window explains what your location is used for:

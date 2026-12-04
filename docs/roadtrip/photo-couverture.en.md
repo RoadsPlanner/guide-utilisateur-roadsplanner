@@ -2,7 +2,7 @@
 
 A cover photo helps you **recognise your road trips at a glance** in « Mes roadtrips ». It is also shown large at the top of the dashboard.
 
-![The dashboard with its cover photo and the « Photo de couverture » button](../images/captures/tableau-de-bord-r2.png){ .capture loading=lazy }
+![The dashboard with its cover photo and the « Photo de couverture » button](../images/captures/tableau-de-bord-couverture.png){ .capture loading=lazy }
 
 ## Choose the photo
 

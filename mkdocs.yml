@@ -4,13 +4,12 @@ repo_url: https://github.com/RoadsPlanner/guide-utilisateur-roadsplanner
 repo_name: RoadsPlanner
 nav:
   - Accueil: index.md
-  - Nouveautés de la version 2: nouveautes.md
   - Premiers pas:
       - Créer un compte: premiers-pas/creer-un-compte.md
+      - Le premier lancement: premiers-pas/premier-lancement.md
       - Se connecter et se déconnecter: premiers-pas/se-connecter.md
       - Découvrir l'écran: premiers-pas/decouvrir-l-ecran.md
       - Installer l'application: premiers-pas/installer.md
-      - Le premier lancement: premiers-pas/premier-lancement.md
   - Préparer un roadtrip:
       - Créer un roadtrip: roadtrip/creer.md
       - Ajouter une étape: roadtrip/ajouter-une-etape.md
@@ -18,10 +17,10 @@ nav:
       - Coût, dates et visuel de l'hébergement: roadtrip/hebergement-cout-visuel.md
       - Prévoir des activités: roadtrip/activites.md
       - Suivre le roadtrip: roadtrip/tableau-de-bord.md
+      - Choisir une photo de couverture: roadtrip/photo-couverture.md
       - Voir le trajet sur la carte: roadtrip/carte.md
       - Modifier ou supprimer: roadtrip/modifier-supprimer.md
       - Annuler une suppression: roadtrip/annuler-suppression.md
-      - Choisir une photo de couverture: roadtrip/photo-couverture.md
   - Le budget:
       - Consulter le budget: budget/consulter.md
       - Ajouter une dépense: budget/ajouter-une-depense.md
@@ -92,7 +91,6 @@ plugins:
             Questions fréquentes: FAQ
             Problèmes et solutions: Problems and solutions
             Lexique: Glossary
-            Nouveautés de la version 2: What's new in version 2
             Le premier lancement: First launch
             Coût, dates et visuel de l'hébergement: Accommodation cost, dates and attachment
             Prévoir des activités: Plan activities

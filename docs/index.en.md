@@ -7,11 +7,13 @@ You don't need any technical knowledge to follow this guide. The first time, the
 !!! info "The app is in French"
     The RoadsPlanner interface is only available in French. In this guide, buttons and messages are written as they appear on screen, in French, followed by their English meaning, for example <span class="ui">+ Nouveau roadtrip</span> (*New road trip*).
 
-The guide has four parts:
+The guide has six parts:
 
 - [Getting started](premiers-pas/creer-un-compte.md): create an account, log in, find your way around;
-- [Plan a road trip](roadtrip/creer.md): create the trip, add stops, choose where to sleep;
-- [Travel together](partage/partager.md): share a road trip with your travel companions;
+- [Plan a road trip](roadtrip/creer.md): create the trip, add stops, choose where to sleep, plan activities;
+- [The budget](budget/consulter.md): follow what the trip costs and add your expenses;
+- [During the trip](voyage/roadtrip-en-cours.md): follow the road trip in progress, open the route in your GPS, get notifications;
+- [Travel together](partage/partager.md): share a road trip with your travel companions and meet up;
 - [Help](aide/faq.md): frequently asked questions, common problems and glossary.
 
 ## To get started

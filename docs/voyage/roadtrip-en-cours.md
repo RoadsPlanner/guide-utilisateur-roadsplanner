@@ -6,7 +6,7 @@ Pendant le voyage, la page **Mes roadtrips** met en avant le roadtrip **en cours
 
 ## Les statuts
 
-Depuis la version 2, le statut d'un roadtrip dépend **seulement de ses dates** :
+Dans « Mes roadtrips », le statut d'un roadtrip dépend **de ses dates** :
 
 | Statut | Quand |
 |---|---|

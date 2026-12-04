@@ -6,7 +6,7 @@ During the trip, the **Mes roadtrips** (*My road trips*) page highlights the roa
 
 ## The statuses
 
-Since version 2, a road trip's status depends **only on its dates**:
+In « Mes roadtrips », a road trip's status depends **on its dates**:
 
 | Status | When |
 |---|---|

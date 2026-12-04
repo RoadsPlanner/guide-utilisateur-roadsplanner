@@ -1,6 +1,6 @@
 # Undo a deletion
 
-Deleted a road trip by mistake? Since version 2, you can **go back**.
+Deleted a road trip by mistake? You can **go back**.
 
 ## How to do it
 

@@ -4,11 +4,13 @@
 
 Pas besoin de connaissances techniques pour suivre ce guide. La première fois, le plus simple est de lire les pages dans l'ordre.
 
-Le guide est découpé en quatre parties :
+Le guide est découpé en six parties :
 
 - [Premiers pas](premiers-pas/creer-un-compte.md) : créer un compte, se connecter, découvrir l'écran ;
-- [Préparer un roadtrip](roadtrip/creer.md) : créer le voyage, ajouter les étapes, choisir où dormir ;
-- [Voyager à plusieurs](partage/partager.md) : partager un roadtrip avec vos compagnons de route ;
+- [Préparer un roadtrip](roadtrip/creer.md) : créer le voyage, ajouter les étapes, choisir où dormir, prévoir les activités ;
+- [Le budget](budget/consulter.md) : suivre ce que coûte le voyage et ajouter vos dépenses ;
+- [Pendant le voyage](voyage/roadtrip-en-cours.md) : suivre le roadtrip en cours, ouvrir l'itinéraire dans le GPS, recevoir les notifications ;
+- [Voyager à plusieurs](partage/partager.md) : partager un roadtrip avec vos compagnons de route et vous donner rendez-vous ;
 - [Aide](aide/faq.md) : questions fréquentes, problèmes courants et lexique.
 
 ## Pour commencer

@@ -2,7 +2,7 @@
 
 Une photo de couverture vous aide à **reconnaître vos roadtrips d'un coup d'œil** dans « Mes roadtrips ». Elle s'affiche aussi en grand en haut du tableau de bord.
 
-![Le tableau de bord avec sa photo de couverture et le bouton « Photo de couverture »](../images/captures/tableau-de-bord-r2.png){ .capture loading=lazy }
+![Le tableau de bord avec sa photo de couverture et le bouton « Photo de couverture »](../images/captures/tableau-de-bord-couverture.png){ .capture loading=lazy }
 
 ## Choisir la photo
 
