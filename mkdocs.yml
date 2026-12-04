@@ -4,21 +4,36 @@ repo_url: https://github.com/RoadsPlanner/guide-utilisateur-roadsplanner
 repo_name: RoadsPlanner
 nav:
   - Accueil: index.md
+  - Nouveautés de la version 2: nouveautes.md
   - Premiers pas:
       - Créer un compte: premiers-pas/creer-un-compte.md
       - Se connecter et se déconnecter: premiers-pas/se-connecter.md
       - Découvrir l'écran: premiers-pas/decouvrir-l-ecran.md
       - Installer l'application: premiers-pas/installer.md
+      - Le premier lancement: premiers-pas/premier-lancement.md
   - Préparer un roadtrip:
       - Créer un roadtrip: roadtrip/creer.md
       - Ajouter une étape: roadtrip/ajouter-une-etape.md
       - Choisir où dormir: roadtrip/hebergement.md
+      - Coût, dates et visuel de l'hébergement: roadtrip/hebergement-cout-visuel.md
+      - Prévoir des activités: roadtrip/activites.md
       - Suivre le roadtrip: roadtrip/tableau-de-bord.md
       - Voir le trajet sur la carte: roadtrip/carte.md
       - Modifier ou supprimer: roadtrip/modifier-supprimer.md
+      - Annuler une suppression: roadtrip/annuler-suppression.md
+      - Choisir une photo de couverture: roadtrip/photo-couverture.md
+  - Le budget:
+      - Consulter le budget: budget/consulter.md
+      - Ajouter une dépense: budget/ajouter-une-depense.md
+      - Modifier le budget: budget/modifier-le-budget.md
+  - Pendant le voyage:
+      - Le roadtrip en cours: voyage/roadtrip-en-cours.md
+      - Ouvrir l'itinéraire dans le GPS: voyage/itineraire-gps.md
+      - Les notifications: voyage/notifications.md
   - Voyager à plusieurs:
       - Partager un roadtrip: partage/partager.md
       - Les droits de chacun: partage/droits.md
+      - Klaxonner le groupe: partage/klaxonner.md
   - Aide:
       - Questions fréquentes: aide/faq.md
       - Problèmes et solutions: aide/problemes.md
@@ -77,6 +92,21 @@ plugins:
             Questions fréquentes: FAQ
             Problèmes et solutions: Problems and solutions
             Lexique: Glossary
+            Nouveautés de la version 2: What's new in version 2
+            Le premier lancement: First launch
+            Coût, dates et visuel de l'hébergement: Accommodation cost, dates and attachment
+            Prévoir des activités: Plan activities
+            Annuler une suppression: Undo a deletion
+            Choisir une photo de couverture: Choose a cover photo
+            Le budget: The budget
+            Consulter le budget: View the budget
+            Ajouter une dépense: Add an expense
+            Modifier le budget: Edit the budget
+            Pendant le voyage: During the trip
+            Le roadtrip en cours: The road trip in progress
+            Ouvrir l'itinéraire dans le GPS: Open the route in your GPS
+            Les notifications: Notifications
+            Klaxonner le groupe: Honk at the group
 
 markdown_extensions:
   - attr_list
